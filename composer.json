@@ -1,0 +1,12 @@
+
+{
+    "name": "izinlink/aplikasi-izinlink",
+    "description": "Sistem Informasi Izin Keluar Kelas SMKN 1 Karang Baru",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "require": {}
+}

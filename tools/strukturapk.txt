@@ -1,0 +1,102 @@
+
+5APKIZINKELUARKELASTASYA-oop/
+│
+├── index.php
+├── koneksi.php
+├── composer.json
+├── buatuser.php
+│
+├── tools/
+│   ├── pedomanpaket4.docx
+│   ├── strukturdb.sql
+│   └── strukturapk.txt
+│
+├── src/
+│   ├── Models/
+│   │   ├── User.php
+│   │   ├── Siswa.php
+│   │   ├── Kelas.php
+│   │   └── Pengajuan.php
+│   │
+│   └── Controllers/
+│       ├── LandingController.php
+│       ├── AuthController.php
+│       ├── DashboardController.php
+│       ├── UserController.php
+│       ├── SiswaController.php
+│       ├── KelasController.php
+│       ├── PengajuanController.php
+│       └── LaporanController.php
+│
+├── views/
+│   │
+│   ├── component/
+│   │   ├── tamu/
+│   │   │   ├── navbar.php
+│   │   │   └── footer.php
+│   │   │
+│   │   ├── user/
+│   │   │   ├── navbar.php
+│   │   │   ├── sidebar.php
+│   │   │   └── footer.php
+│   │   │
+│   │   ├── header.php
+│   │   └── footerjs.php
+│   │
+│   ├── Landing/
+│   │   ├── home.php
+│   │   ├── tentang.php
+│   │   ├── kontak.php
+│   │   └── daftarisi.php
+│   │
+│   ├── Auth/
+│   │   ├── loginuser.php
+│   │   ├── loginsiswa.php
+│   │   └── registerpeserta.php
+│   │
+│   ├── Dashboard/
+│   │   ├── admin.php
+│   │   ├── guru.php
+│   │   └── siswa.php
+│   │
+│   ├── User/
+│   │   ├── index.php
+│   │   ├── create.php
+│   │   ├── edit.php
+│   │   └── show.php
+│   │
+│   ├── Siswa/
+│   │   ├── index.php
+│   │   ├── create.php
+│   │   ├── edit.php
+│   │   └── show.php
+│   │
+│   ├── Kelas/
+│   │   ├── index.php
+│   │   ├── create.php
+│   │   ├── edit.php
+│   │   └── show.php
+│   │
+│   ├── Pengajuan/
+│   │   ├── index.php
+│   │   ├── create.php
+│   │   ├── edit.php
+│   │   └── show.php
+│   │
+│   ├── Profil/
+│   │   ├── admin.php
+│   │   ├── guru.php
+│   │   ├── siswa.php
+│   │   └── edit.php
+│   │
+│   └── Laporan/
+│       ├── harian.php
+│       ├── bulanan.php
+│       └── tahunan.php
+│
+├── assets/
+│   └── images/
+│       ├── user/
+│       └── siswa/
+│
+└── vendor/
