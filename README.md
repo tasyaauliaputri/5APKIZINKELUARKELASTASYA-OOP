@@ -1,1 +1,1 @@
-https://github.com/tasyaauliaputri/5APKIZINKELUARKELASTASYA-OOP.git
+https://tasyaauliaputri.github.io/5APKIZINKELUARKELASTASYA-OOP/
